@@ -55,6 +55,18 @@ typing-extensions>=4.7.1
 urllib3>=2.0.5
 certifi>=2023.7.22
 
+# Outils spécifiques CrewAI (ajoutés)
+serper-search-tools>=1.0.0
+freshness-validator>=1.0.0
+final-headline-analyzer>=1.0.0
+adaptive-keyword-context>=1.0.0
+advanced-keyword-tools>=1.0.0
+economic-data-validator>=1.0.0
+rss-headline-generator>=1.0.0
+real-time-price-validator>=1.0.0
+real-time-forex-api>=1.0.0
+validation-logger>=1.0.0
+
 # Optional (comment if not needed)
 # replicate>=0.8.3  # Uncomment if using Replicate for image generation
 # fredapi>=0.5.0    # Uncomment if using FRED API
